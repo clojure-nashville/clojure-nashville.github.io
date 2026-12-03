@@ -1,3 +1,3 @@
 # clojure-nashville.github.io
 
-![Project Banner](clojure_logo.svg)
+![Project Banner](clojure-logo.svg)
