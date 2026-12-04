@@ -7,6 +7,7 @@
   <style>
     body {
       margin: 0;
+      padding: 0;
       min-height: 100vh;
       display: flex;
       justify-content: center;
@@ -21,8 +22,12 @@
       padding: 3rem 2.5rem;
       border-radius: 16px;
       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-      max-width: 420px;
+      max-width: 500px;
       width: 90%;
+      background-image: url("nashville-skyline-1-20261203.png");
+      background-position: top;
+      background-repeat: no-repeat;
+      background-size: 101%;
     }
     .logo {
       width: 110px;
@@ -38,6 +43,10 @@
       margin: 0 0 1.5rem;
       line-height: 1.6;
       color: #475569;
+    }
+    pre {
+      text-align: left;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
     }
     .btn {
       display: inline-block;
@@ -61,15 +70,27 @@
       src="clojure-logo.svg"
       alt="Clojure Logo"
     >
-    <h1>Hello, Clojure!</h1>
-    <p>
-      A dynamic, general-purpose programming language that combines the 
-      approachability of a scripting language with a robust infrastructure 
-      for multithreaded programming.
-    </p>
-    <a class="btn" href="https://clojure.org" target="_blank" rel="noopener">
-      Learn More
-    </a>
+    <h1>Clojure/nashville</h1>
+    Est. 2026
+    <pre><code>
+(comment
+"We meet to learn, share ideas, and have fun with Clojure and
+ ClojureScript.
+
+ Meet other local developers interested in Clojure (and other Lisp
+ dialects).
+
+ We aim to grow and create a vibrant group and welcome participation
+ from everyone.
+
+ Reach out if you'd like to get involved and help grow the Clojure
+ community — whether that's giving a talk, helping organize an event,
+ or just showing up and sharing ideas — we'd love to have you."
+
+ Stay tuned for our upcomming initial meeting. Date and venue TBD.
+
+)
+    </code></pre>
   </main>
 </body>
 </html>
