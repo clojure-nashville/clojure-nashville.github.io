@@ -45,7 +45,7 @@
           font-size: 0.8rem;
           display: inline;
           text-align: left;
-
+          white-space: pre;
           /* No need to specify font-family, al broswers now
           /* apply 'monospace' by default. */
           /* font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; */
@@ -64,6 +64,7 @@
           font-size: 0.8rem;
           display: none;
           text-align: left;
+          white-space: pre;
       }
     }
     @media (max-width: 639px) {
@@ -72,12 +73,13 @@
           font-size: 0.8rem;
           display: none;
           text-align: left;
+          white-space: pre;
       }
       pre.comment-narrow {
           font-size: 0.8rem;
           display: inline;
           text-align: left;
-
+          white-space: pre;
       }
     }
     .logo {
@@ -120,7 +122,8 @@
     <h1>Clojure/nashville</h1>
     Est. 2026
       <div class="comment-wrapper">
-      <pre class="comment-narrow"><code>
+        <pre class="comment-narrow">
+          <code>
 (comment
   "We meet to learn, share ideas, and have
   fun with Clojure and ClojureScript.
@@ -141,8 +144,9 @@
 
   Stay tuned for our upcoming initial
   meeting. Date and venue TBD")
-  </code></pre>
-  <pre class="comment-wide"><code>
+          </code>
+        </pre>
+    <pre class="comment-wide"><code>
 (comment
   "We meet to learn, share ideas, and have fun with Clojure/ClojureScript.
 
@@ -152,13 +156,13 @@
   everyone.
 
   Reach out if you'd like to get involved and help grow the Clojure community
-  — whether that's giving a talk, helping organize an event, or just showing up
+   whether that's giving a talk, helping organize an event, or just showing up
   and sharing ideas. We'd love to have you.
 
   Stay tuned for our upcomming initial meeting. Date and venue TBD")
-      </code></pre>
+          </code>
+        </pre>
       </div>
-
   </main>
 </body>
 </html>
