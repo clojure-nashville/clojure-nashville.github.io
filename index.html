@@ -22,12 +22,63 @@
       padding: 3rem 2.5rem;
       border-radius: 16px;
       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-      max-width: 500px;
+      max-width: 420px;
       width: 90%;
       background-image: url("nashville-skyline-1-20261203.png");
       background-position: top;
       background-repeat: no-repeat;
-      background-size: 101%;
+      background-size: 90%;
+    }
+    .comment-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+    @media (min-width: 640px) { /* Tablet */
+      .card {
+        max-width: 640px;
+        width: 90%;
+        margin: 0 auto;
+        background-size: 90%;
+      }
+      pre.comment-wide {
+          /* Styles for viewports 400px wide or narrower go here */
+          font-size: 0.8rem;
+          display: inline;
+          text-align: left;
+
+          /* No need to specify font-family, al broswers now
+          /* apply 'monospace' by default. */
+          /* font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; */
+
+          /* Intial attempts included wrapping, but then just opted to */
+          /* have two dynamic (based on width) CSS classes: */
+          /* comment-wide and comment-narrow */
+          /*
+          white-space: pre-wrap;
+          overflow-wrap: break-word;
+          width: fit-content;
+          margin: 0 auto;
+          */
+      }
+      pre.comment-narrow {
+          font-size: 0.8rem;
+          display: none;
+          text-align: left;
+      }
+    }
+    @media (max-width: 639px) {
+      pre.comment-wide {
+        /* Styles for viewports 639px wide or narrower go here */
+          font-size: 0.8rem;
+          display: none;
+          text-align: left;
+      }
+      pre.comment-narrow {
+          font-size: 0.8rem;
+          display: inline;
+          text-align: left;
+
+      }
     }
     .logo {
       width: 110px;
@@ -43,10 +94,6 @@
       margin: 0 0 1.5rem;
       line-height: 1.6;
       color: #475569;
-    }
-    pre {
-      text-align: left;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
     }
     .btn {
       display: inline-block;
@@ -72,25 +119,46 @@
     >
     <h1>Clojure/nashville</h1>
     Est. 2026
-    <pre><code>
+      <div class="comment-wrapper">
+      <pre class="comment-narrow"><code>
 (comment
-"We meet to learn, share ideas, and have fun with Clojure and
- ClojureScript.
+  "We meet to learn, share ideas, and have
+  fun with Clojure and ClojureScript.
 
- Meet other local developers interested in Clojure (and other Lisp
- dialects).
+  Meet other local developers interested
+  in Clojure (and other Lisp dialects).
 
- We aim to grow and create a vibrant group and welcome participation
- from everyone.
+  We aim to grow and create a vibrant
+  group and welcome participation from
+  everyone.
 
- Reach out if you'd like to get involved and help grow the Clojure
- community — whether that's giving a talk, helping organize an event,
- or just showing up and sharing ideas — we'd love to have you."
+  Reach out if you'd like to get
+  involved and help grow the Clojure
+  community - whether that's giving a
+  talk, helping organize an event, or
+  just showing up and sharing ideas.
+  We'd love to have you.
 
- Stay tuned for our upcomming initial meeting. Date and venue TBD.
+  Stay tuned for our upcoming initial
+  meeting. Date and venue TBD")
+  </code></pre>
+  <pre class="comment-wide"><code>
+(comment
+  "We meet to learn, share ideas, and have fun with Clojure/ClojureScript.
 
-)
-    </code></pre>
+  Meet other local developers interested in Clojure (and other Lisp dialects).
+
+  We aim to grow and create a vibrant group and welcome participation from
+  everyone.
+
+  Reach out if you'd like to get involved and help grow the Clojure community
+  — whether that's giving a talk, helping organize an event, or just showing up
+  and sharing ideas. We'd love to have you.
+
+  Stay tuned for our upcomming initial meeting. Date and venue TBD")
+      </code></pre>
+      </div>
+
   </main>
 </body>
 </html>
